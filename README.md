@@ -13,7 +13,7 @@ Does acting on SemiAnalysis' *public* posts make money? Rules fixed before any r
 
 ## Results (data to 2026-12-23)
 
-366 public posts, 483 calls (268 long, 215 short), 101 priced tickers with 6-month results.
+366 public posts, 483 calls (269 long, 214 short), 101 priced tickers with 6-month results.
 
 | Test | Hit rate | Mean | 95% CI |
 |---|---|---|---|
