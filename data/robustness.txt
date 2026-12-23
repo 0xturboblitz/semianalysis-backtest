@@ -1,0 +1,119 @@
+== 24 months
+vs SMH                                     n=307 hit=54% mean=+16.5% median=+7.8% CI[+0.0%,+36.2%]
+vs SPY                                     n=307 hit=55% mean=+13.3% median=+6.8% CI[-4.4%,+36.0%]
+== other benchmarks
+SOXX 6m                                    n=415 hit=49% mean=-0.9% median=-0.4% CI[-4.6%,+2.8%]
+SOXX 12m                                   n=369 hit=48% mean=+2.1% median=-2.3% CI[-4.9%,+7.9%]
+SOXX 12m longs                             n=191 hit=41% mean=+6.6% median=-6.7% CI[-9.9%,+20.7%]
+SOXX 12m shorts                            n=178 hit=54% mean=-2.7% median=+3.1% CI[-15.0%,+7.4%]
+XSD 6m                                     n=415 hit=46% mean=-2.2% median=-3.2% CI[-5.6%,+1.9%]
+XSD 12m                                    n=369 hit=43% mean=-0.8% median=-6.0% CI[-8.1%,+8.2%]
+XSD 12m longs                              n=191 hit=46% mean=+14.4% median=-3.1% CI[-2.7%,+29.3%]
+XSD 12m shorts                             n=178 hit=40% mean=-17.2% median=-7.6% CI[-29.2%,-3.9%]
+QQQ 6m                                     n=415 hit=49% mean=+0.7% median=-0.4% CI[-3.2%,+5.9%]
+QQQ 12m                                    n=369 hit=49% mean=+6.2% median=-1.2% CI[-1.9%,+17.6%]
+QQQ 12m longs                              n=191 hit=52% mean=+23.7% median=+1.3% CI[+7.0%,+44.3%]
+QQQ 12m shorts                             n=178 hit=45% mean=-12.6% median=-3.7% CI[-24.7%,-1.9%]
+== filters
+conf >= 2                                  n=285 hit=49% mean=-1.3% median=-0.4% CI[-5.5%,+4.0%]
+conf >= 2, 12m                             n=250 hit=49% mean=+1.7% median=-1.3% CI[-5.6%,+9.3%]
+one vote per post                          n=193 hit=49% mean=-0.5% median=-0.3% CI[-4.5%,+3.7%]
+one vote per post, 12m                     n=174 hit=51% mean=+2.6% median=+0.8% CI[-4.2%,+9.5%]
+one vote per ticker: 6m +4.3%, 12m +3.4%
+== leave one ticker out (12m)
+without NVDA                               n=326 hit=48% mean=+3.1% median=-1.4% CI[-3.9%,+9.7%]
+without INTC                               n=338 hit=45% mean=+2.3% median=-3.5% CI[-3.9%,+8.2%]
+without AMD                                n=345 hit=48% mean=+3.6% median=-1.4% CI[-3.6%,+9.8%]
+without GOOGL                              n=354 hit=48% mean=+4.7% median=-1.4% CI[-2.0%,+10.6%]
+without 005930.KS                          n=356 hit=47% mean=+4.0% median=-2.2% CI[-3.2%,+10.3%]
+== direction by ticker (12m vs SMH)
+               count  mean   hit
+ticker    dir                   
+005930.KS -1      11 -0.10  0.73
+8035.T     1       5 -0.13  0.20
+AMAT       1       6 -0.20  0.00
+AMD       -1      12 -0.03  0.50
+           1      12  0.24  0.42
+AMZN       1       6 -0.49  0.00
+ASML      -1       7  0.19  0.71
+AVGO       1       6  0.30  0.83
+GOOGL      1      11 -0.23  0.18
+INTC      -1      27  0.26  0.89
+LRCX      -1       5  0.08  0.40
+           1       6 -0.08  0.33
+MRVL       1       6 -0.17  0.17
+MSFT       1       6 -0.25  0.00
+MU        -1       5  0.01  0.80
+NVDA      -1      13 -0.55  0.23
+           1      30  0.39  0.57
+QCOM      -1       5  0.13  0.60
+           1       8 -0.13  0.62
+TSM        1       9 -0.10  0.11
+day of publication:                                            n=472 hit=52% mean=+0.5% median=+0.1% CI[+0.1%,+0.8%]
+next day (before our entry):                                            n=472 hit=51% mean=+0.2% median=+0.1% CI[-0.1%,+0.4%]
+day before:                                            n=472 hit=45% mean=-0.2% median=-0.1% CI[-0.6%,+0.1%]
+== 7 calls without prices; if all lost 100%: -2.1%, if all gained 100%: +1.2%
+== placebo, random dates, same tickers and directions
+all vs SMH 12m: actual +4.0%, random +3.5% [-4.8%,+11.3%]
+longs vs SPY 12m: actual +25.3%, random +38.0% [+26.4%,+49.9%]
+shorts vs SPY 12m: actual -17.2%, random -33.0% [-48.5%,-19.2%]
+raw 12m move of names they liked +37.1% (median +11.5%), disliked +31.2% (median +21.0%)
+== confidence 2-3 extremes, 12m
+          date     ticker  dir tier  conf   SMH_12m                                                                                      quote
+245 2023-08-20       NVDA    1    A     2  1.067419  profit margins and cash flow conversion are so high that by the end of next year, the ...
+365 2025-11-06       IREN   -1    A     2  1.077298       their economic returns aren’t what has commonly been depicted by market participants
+276 2023-10-24        STM   -1    B     2  1.105417  gain share from companies like Texas Instruments, STMicroelectronics, Analog Devices, ...
+265 2023-10-10       NVDA    1    B     2  1.175407                           If this plan is successful, Nvidia blows everyone out the water.
+296 2024-07-17  300502.SZ    1    B     2  1.187818  Nvidia is expanding the supply chain greatly to Eoptolink from just Fabrinet and Innol...
+241 2023-07-05       NVDA    1    B     2  1.193277  The highest-end Nvidia GPU, H100, will remain sold out until Q1 of next year, despite ...
+132 2022-06-29       NVDA    1    B     2  1.275166  Established companies like Intel and AMD may have a shot, but it will take multiple ge...
+343 2025-04-28        VRT    1    A     3  1.398819  Amateur confusion led a Wall Street analyst to forecast a material weakness in Vertiv’...
+279 2023-11-09       NVDA    1    A     3  1.457891  we no longer have CoWoS capacity catching up to demand in late Q2 and are now revising...
+320 2024-12-25         MU    1    B     2  1.820526                                         Micron will be the main supplier of these modules.
+151 2022-09-15       NVDA    1    B     3  1.850904  Nvidia is poised to tackle this problem in a way most other AI startups have not consi...
+349 2025-08-12  000660.KS    1    B     2  3.825189              additional HBM  content- benefitting the memory vendors (primarily SK Hynix).
+          date     ticker  dir tier  conf   SMH_12m                                                                                      quote
+153 2022-09-23       NVDA   -1    B     3 -1.964546                          Nvidia’s competitive positioning will be its weakest in a decade.
+350 2025-08-12  005930.KS   -1    B     2 -1.804697  This is typical for Samsung which often promotes the most aggressive technology implem...
+196 2023-01-16       NVDA   -1    B     3 -1.630155                                             now Nvidia’s moat will be permanently weakened
+273 2023-10-24       NVDA   -1    A     2 -1.553800  It blocks a variety of GPUs that we believe the market and firms like Nvidia did not e...
+347 2025-06-30       ORCL    1    A     3 -1.506858  Oracle’s Cloud Infrastructure business is firing on all cylinders and is greatly outpa...
+358 2025-09-10        AMD   -1    B     3 -1.382385  AMD’s comeback strategy is now looking to be not fast or aggressive, and AMD will find...
+216 2023-04-03       AEHR    1    A     3 -1.360644              we will discuss why Aehr is a better vehicle for long-term SiC and GaN growth
+186 2022-12-01       NVDA   -1    B     2 -1.325962               GPT Model Training Competition Heats Up – Nvidia Has A Legitimate Challenger
+348 2025-07-11       META    1    B     3 -1.128842             In fact, we believe Meta’s ramp in training FLOPS will rival even that of OAI.
+340 2025-04-16    0981.HK    1    B     2 -1.125876  China’s domestic semiconductor supply chain capability has rapidly improved and is sti...
+364 2025-11-06       CRWV    1    B     2 -0.925073      We believe they will be successful doing so for the GB200 and GB300 NVL72 generation.
+367 2025-11-06       ORCL    1    A     2 -0.893884  we think lower margin during a ramp up period makes sense and expect margins to signif...
+== is the 24-month result real?
+24m without NVDA                           n=274 hit=53% mean=+16.0% median=+7.3% CI[-2.8%,+34.8%]
+24m without NVDA, INTC                     n=244 hit=49% mean=+8.5% median=-7.1% CI[-7.7%,+28.2%]
+24m longs                                  n=149 hit=32% mean=+9.4% median=-24.0% CI[-31.4%,+57.4%]
+24m shorts                                 n=158 hit=75% mean=+23.1% median=+39.3% CI[-34.2%,+62.9%]
+24m tier A                                 n= 90 hit=51% mean=+7.4% median=+5.5% CI[-18.9%,+32.1%]
+24m conf >= 2                              n=208 hit=55% mean=+19.7% median=+13.9% CI[-2.5%,+41.2%]
+24m one vote per ticker +25.9%
+random dates +16.8% [-1.1%,+34.5%] actual +16.5%
+shuffled tickers SMH_6m: actual -0.4%, shuffled +0.8% [-3.1%,+4.6%] p=0.707
+shuffled tickers SMH_12m: actual +4.0%, shuffled +2.7% [-5.3%,+11.3%] p=0.373
+shuffled tickers SMH_24m: actual +16.5%, shuffled -0.8% [-20.5%,+19.3%] p=0.057
+== portfolio from newsletter launch, and sensitivity to start and end
+all long                           from 2021-05-04 CAGR +27.5% vs SMH +27.3% SPY +12.0% | alpha -0.5% t=-0.11 beta 0.93/0.29 maxDD -44%
+tier A long                        from 2021-05-04 CAGR +22.2% vs SMH +27.3% SPY +12.0% | alpha -2.5% t=-0.25 beta 0.93/0.38 maxDD -55%
+all short                          from 2021-05-04 CAGR -35.7% vs SMH +27.3% SPY +12.0% | alpha -9.2% t=-1.64 beta -0.75/-0.44 maxDD -94%
+tier A short                       from 2021-05-04 CAGR -33.4% vs SMH +27.3% SPY +12.0% | alpha -10.4% t=-1.28 beta -0.27/-1.16 maxDD -93%
+all both                           from 2021-05-04 CAGR -1.0% vs SMH +27.3% SPY +12.0% | alpha -6.2% t=-1.25 beta 0.22/-0.01 maxDD -43%
+tier A both                        from 2021-05-04 CAGR -1.3% vs SMH +27.3% SPY +12.0% | alpha -7.0% t=-0.86 beta 0.35/-0.14 maxDD -39%
+long, calls since 2022             from 2022-02-02 CAGR +29.5% vs SMH +28.2% SPY +12.0% | alpha +0.3% t=+0.06 beta 0.99/0.17 maxDD -42%
+long, calls since 2023             from 2023-03-02 CAGR +50.3% vs SMH +42.4% SPY +19.3% | alpha +1.6% t=+0.27 beta 0.94/0.40 maxDD -42%
+long, calls since 2024             from 2024-02-02 CAGR +59.4% vs SMH +36.2% SPY +16.6% | alpha +9.4% t=+1.20 beta 1.02/0.53 maxDD -42%
+long, calls since 2025             from 2025-02-04 CAGR +47.1% vs SMH +40.8% SPY +12.9% | alpha -1.3% t=-0.19 beta 0.95/0.87 maxDD -42%
+long, until 2024-12-31             from 2021-05-04 CAGR +19.4% vs SMH +22.0% SPY +11.3% | alpha -1.1% t=-0.21 beta 0.75/0.40 maxDD -44%
+long, until 2025-12-31             from 2021-05-04 CAGR +26.9% vs SMH +27.5% SPY +12.7% | alpha -0.1% t=-0.03 beta 0.86/0.34 maxDD -44%
+long, until 2026-06-30             from 2021-05-04 CAGR +40.2% vs SMH +40.0% SPY +13.5% | alpha -0.2% t=-0.05 beta 0.93/0.29 maxDD -44%
+long without NVDA                  from 2021-05-04 CAGR +26.8% vs SMH +27.3% SPY +12.0% | alpha -0.9% t=-0.19 beta 0.94/0.26 maxDD -43%
+long without AVGO                  from 2021-05-04 CAGR +26.5% vs SMH +27.3% SPY +12.0% | alpha -1.5% t=-0.36 beta 0.93/0.32 maxDD -44%
+long without CRDO                  from 2021-05-04 CAGR +27.5% vs SMH +27.3% SPY +12.0% | alpha -0.2% t=-0.05 beta 0.91/0.30 maxDD -44%
+long without 000660.KS             from 2021-05-04 CAGR +25.5% vs SMH +27.3% SPY +12.0% | alpha -1.7% t=-0.40 beta 0.89/0.33 maxDD -44%
+long without MU                    from 2021-05-04 CAGR +26.5% vs SMH +27.3% SPY +12.0% | alpha -1.2% t=-0.26 beta 0.92/0.30 maxDD -44%
+shuffled-ticker long portfolios: median +32.1% [+23.0%,+42.7%]
